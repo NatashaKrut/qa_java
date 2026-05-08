@@ -1,5 +1,4 @@
 import com.example.Feline;
-import com.example.Lion;
 import com.example.LionAlex;
 import org.junit.jupiter.api.Test;
 
